@@ -1,0 +1,76 @@
+Git Commit History for School ERP Dashboard
+
+1. init: project scaffold with vite/react and tailwind
+   - Initialize Vite React project
+   - Install Tailwind CSS, PostCSS, Autoprefixer
+   - Configure tailwind.config.js and postcss.config.js
+   - Setup globals.css with Tailwind directives
+
+2. feat(layout): add sidebar and topbar
+   - Create Sidebar.jsx with desktop and mobile drawer versions
+   - Create Topbar.jsx with search, notifications, and profile
+   - Implement responsive behavior (sidebar hidden on mobile)
+   - Add ARIA labels and keyboard navigation support
+
+3. feat(data): add mock data files and hooks
+   - Create mockMetrics.js with widget data and chart data
+   - Create mockActivity.js with activity feed items
+   - Create mockChat.js with sample responses
+   - Create useChat.js hook with localStorage persistence
+   - Create useWindowSize.js hook for responsive behavior
+
+4. feat(dashboard): add metric widgets and charts
+   - Create WidgetCard.jsx reusable component
+   - Create DashboardGrid.jsx with 4 metric cards
+   - Integrate Recharts for attendance trend line chart
+   - Add student enrollment bar chart
+   - Create quick actions section with buttons
+
+5. feat(activity): add activity feed with filters and load more
+   - Create ActivityFeed.jsx component
+   - Implement filter tabs (All, Mentions, Alerts)
+   - Add load more button with mock pagination
+   - Display time-stamped activity items with icons
+
+6. feat(chat): add chatbot UI with mock responses and localStorage
+   - Create Chatbot.jsx with floating button and popup UI
+   - Create ChatMessage.jsx for message display
+   - Implement useChat hook with localStorage persistence
+   - Add typing delay simulation (800ms + random 700ms)
+   - Add message timestamp display
+   - Add clear history functionality
+
+7. feat(responsive): add responsive design and mobile drawer
+   - Implement responsive grid (1 col mobile, 2 col tablet, 3-4 col desktop)
+   - Add mobile hamburger menu and sidebar drawer
+   - Use Tailwind breakpoints (md, lg)
+   - Test on different screen sizes
+
+8. feat(animations): add micro-animations and transitions
+   - Add fade-in animation to chat messages
+   - Add slide-in animation to chatbot popup
+   - Implement hover effects on buttons and cards
+   - Add pulse animation to notification dot
+   - Add smooth transitions on color changes
+
+9. feat(accessibility): improve accessibility and UX
+   - Add ARIA labels to all interactive elements
+   - Implement keyboard navigation (Tab, Enter, Escape)
+   - Add focus indicators on keyboard navigation
+   - Improve color contrast ratios
+   - Use semantic HTML (header, main, nav, aside)
+   - Add role attributes and aria-pressed states
+
+10. chore: add README and .env.example
+    - Write comprehensive README.md with setup instructions
+    - Add deployment guide for Vercel
+    - Document project structure and features
+    - Create .env.example with all environment variables
+    - Add accessibility and testing information
+
+11. chore: final polish and documentation
+    - Review all components for consistency
+    - Ensure all colors use design tokens
+    - Test responsive behavior on multiple devices
+    - Verify localStorage persistence
+    - Final code review and cleanup
